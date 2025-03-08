@@ -9,7 +9,7 @@ XenonAnalyze.exe [input .xex file] [output jump_tables.toml file]
 ```
 
 The patterns in XenonAnalyze are defined like this:
-```
+```cpp
 uint32_t absoluteSwitch[] = {
     PPC_INST_LIS,
     PPC_INST_ADDI,
